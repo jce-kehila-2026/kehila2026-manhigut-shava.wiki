@@ -2,9 +2,7 @@
 
 ## About
 
-A web platform that connects graduates of the Young Women Politicians program, helping them find mentors, request help from alumni, and stay engaged through events.
-
-**Young Women Politicians** is an independent movement founded by Nitzan Senior in 2015 to promote women in politics through campus courses and an active graduate community.
+This web app is a secure platform for graduates of "The Movement for Equal Leadership" (התנועה למנהיגות שווה) to connect, share knowledge, and support each other. Graduates create profiles, follow peers, post content, and request help, while privacy is fully protected—contact info is shared only with approval. The system also allows the NGO to track graduate activity over time and reduce reliance on multiple Excel files.
 
 ---
 
