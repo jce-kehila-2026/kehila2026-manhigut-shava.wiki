@@ -1,23 +1,3 @@
-## Use-Case UML
-<img width="1012" height="481" alt="Screenshot 2026-02-17 214022" src="https://github.com/user-attachments/assets/b1f27183-8b55-4bad-b733-fe0b67d596bb"/>
-
-### Short Explanation
-
-The Use Case Diagram illustrates the main interactions between the two system actors: **Graduate** and **Admin**.
-
-The **Graduate** can register, log in, complete the onboarding form, manage their profile, search for other graduates, and view or respond to help requests.
-
-The **Admin** is responsible for managing graduate profiles, importing data, editing signup forms, approving registrations, managing events, and viewing system statistics.
-
-Some use cases include internal processes such as **Validate Credentials** during login and **Send Notifications** during event management.
-
-The diagram represents the functional scope of the Alumni Networking & Support System and defines clear role-based access to system features.
-## System Actors
-
-- Graduate
-- Admin
-
-
 # Use Case Templates
 
 ## Use Case 1: Search for Graduate
