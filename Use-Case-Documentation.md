@@ -6,10 +6,7 @@
 
 
 ## Use-Case UML
-
-![alt](
-<img width="1012" height="481" alt="Screenshot 2026-02-17 214022" src="https://github.com/user-attachments/assets/b1f27183-8b55-4bad-b733-fe0b67d596bb" />
-url)
+(<img width="1012" height="481" alt="Screenshot 2026-02-17 214022" src="https://github.com/user-attachments/assets/b1f27183-8b55-4bad-b733-fe0b67d596bb"/>url)
 
 ### Short Explanation
 
