@@ -1,3 +1,51 @@
+## System Actors
+
+- Graduate (New User)
+- Graduate (Logged-in User)
+- Admin
+
+
+## Use-Case UML
+
+*(Insert Use-Case UML Diagram here)*
+
+
+# Use-Case Templates
+
+
+## Global Use Case: Alumni Networking & Support System
+
+**Name:** Alumni Networking & Support System  
+
+**Brief Description:**  
+A centralized system that allows graduates to register, manage profiles, search for other graduates, send help requests, and enables administrators to monitor system statistics.
+
+**Actors:** Graduate, Admin  
+
+**Preconditions:**
+- System is operational
+- Centralized Alumni Data database is available
+
+**Basic Flow:**
+1. User signs up or logs in
+2. User accesses system features
+3. System processes user actions
+4. System stores and retrieves data accordingly
+
+**Exception Flows:**
+- Invalid login credentials
+- Duplicate email during registration
+- Missing required fields
+- Database unavailable
+
+**Postconditions:**
+- User action completed successfully
+- System data updated accordingly
+
+
+## User Use Cases:
+
+
 # Use Case 1: Search for Graduate
 
 **Use Case Name:** Search for Graduate  
@@ -21,10 +69,10 @@
 10. Graduate clicks WhatsApp or email to connect directly
 
 ## Alternative Flows
-- **6a. No results found:**
+- 6a. No results found:
   - System displays message: "No graduates found matching your search. Try different keywords."
 
-- **6b. More than 20 results:**
+- 6b. More than 20 results:
   - System displays first 20 results with pagination controls
   - Graduate can click "Next" to view more results
 
@@ -32,8 +80,6 @@
 - Search results are displayed to the graduate
 - Graduate can contact other graduates directly via displayed contact information
 
-
----
 
 # Use Case 2: Manage Graduate Profile
 
@@ -57,15 +103,15 @@
 9. System displays success message: "Profile updated successfully."
 
 ## Alternative Flows
-- **6a. Email address is changed to one that already exists:**
+- 6a. Email address is changed to one that already exists:
   - System displays error: "This email is already in use by another graduate."
   - Graduate must use a different email or keep the current one
 
-- **6b. Required field is cleared:**
+- 6b. Required field is cleared:
   - System displays error: "This field is required and cannot be empty."
   - Graduate re-enters information
 
-- **1a. Admin editing a graduate's profile:**
+- 1a. Admin editing a graduate's profile:
   - Admin navigates to graduate management section
   - Admin searches for and selects a specific graduate
   - System displays that graduate's profile in editable form
@@ -73,7 +119,7 @@
   - System updates the profile in Centralized Alumni Data
   - System sends email to the graduate notifying them of the profile changes made by admin
 
-- **4a. Graduate wants to cancel changes:**
+- 4a. Graduate wants to cancel changes:
   - Graduate clicks "Cancel"
   - System discards unsaved changes
   - System returns to profile view with original data
@@ -82,3 +128,81 @@
 - Graduate's profile is updated in Centralized Alumni Data
 - Updated information is immediately reflected in search results
 - If areas of interest changed, future event notifications will match the new interests
+
+
+# Use Case 3: Sign Up as Graduate
+
+**Use Case Name:** Sign Up as Graduate  
+**Actor(s):** Graduate (new user)  
+**Description:** A new graduate registers for an account and gains immediate access to the system.
+
+## Preconditions
+- The graduate is not already registered in the system
+- The signup form has been configured by an admin with required and optional fields
+
+## Basic Flow
+1. Graduate navigates to the web application
+2. Graduate clicks "Sign up as Graduate"
+3. System displays the signup form with admin-configured fields
+4. Graduate fills in all required fields and any desired optional fields
+5. Graduate submits the form
+6. System validates the input
+7. System creates a new graduate account with "active" status
+8. System encrypts and stores the password using bcrypt
+9. System stores all profile data in the Centralized Alumni Data database
+10. System sends a welcome email
+11. System automatically logs the graduate in
+12. System redirects graduate to dashboard
+13. System displays success message
+
+## Alternative Flows
+- Email already exists
+- Required fields missing
+- Weak password
+
+## Postconditions
+- New graduate account created
+- Graduate logged in
+- Profile searchable
+
+
+# Use Case 4: View Graduate Request
+
+**Use Case Name:** View and Respond to Graduate Help Request  
+**Actor(s):** Graduate  
+
+## Preconditions
+- Graduate is logged in
+- Help request exists
+
+## Basic Flow
+1. Graduate logs in
+2. System displays pending requests
+3. Graduate views request details
+4. Graduate clicks Accept or Reject
+5. System updates request status
+6. System sends notification
+
+## Postconditions
+- Request stored with updated status
+
+
+# Use Case 5: View System Statistics
+
+**Use Case Name:** View System Statistics  
+**Actor(s):** Admin  
+
+## Preconditions
+- Admin is logged in
+- System contains data
+
+## Basic Flow
+1. Admin navigates to statistics page
+2. System retrieves current data
+3. System displays statistics dashboard
+4. Admin reviews statistics
+5. Admin may export report
+
+## Postconditions
+- Statistics displayed
+- Optional report generated
