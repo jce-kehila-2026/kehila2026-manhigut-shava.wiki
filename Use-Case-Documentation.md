@@ -21,14 +21,8 @@ Some use cases include internal processes such as **Validate Credentials** durin
 The diagram represents the functional scope of the Alumni Networking & Support System and defines clear role-based access to system features.
 ## System Actors
 
-- Graduate (New User)
-- Graduate (Logged-in User)
+- Graduate
 - Admin
-
-
-## Use-Case UML
-
-*(Insert Use-Case UML Diagram here)*
 
 
 # Use-Case Templates
