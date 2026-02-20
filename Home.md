@@ -1,28 +1,37 @@
 # Alumni Networking & Support System
 
-Welcome to the official project Wiki.  
-A web-based platform designed to connect graduates and support professional networking.
+Welcome to the project Wiki.  
+A smart alumni platform that connects graduates, enables professional networking, support requests, and centralized alumni management.
 
 ---
 
 ## Quick Navigation
-- [[Project Overview]]
-- [[System Requirements]]
-- [[Risk Assessment]]
-- [[Use Case Documentation]]
-- [[Test Plan]]
-
+- Project Overview
+- System Requirements
+- Risk Assessment
+- Use Case Documentation
+- Test Plan
+- Project Status
 
 ---
 
 ## Key Features
-- Role-Based Access (Graduate / Admin)
+- Registration & Role-Based Access (Graduate / Admin)
 - Profile Creation & Management
 - Graduate Search & Expertise Filtering
-- Help Request & Direct Contact
-- Admin Dashboard & System Statistics
+- Help Requests & Direct Contact (WhatsApp / Email)
+- Admin Dashboard (management + statistics + insights)
+- Approval Workflow (profiles managed and monitored by Admin)
 
 ---
 
 ## Getting Started
-Start by reviewing [[Project Overview]] to understand the system background and objectives.
+- Review the **Project Overview** for background information
+- Check **System Requirements** for detailed specifications
+- Explore system flows in **Use Case Documentation**
+- Analyze potential issues in **Risk Assessment**
+
+---
+
+## Contact
+For questions or collaboration inquiries, please contact the project team.
