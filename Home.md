@@ -1,94 +1,76 @@
-# Alumni Networking & Support System – Wiki Home
+# Women's Leadership Alumni Network
 
-Welcome to the official Wiki of the Alumni Networking & Support System.
+## About
 
-This Wiki serves as the central documentation space for our academic software engineering project. It documents the project objectives, system design, development process, teamwork, and key decisions made throughout the project lifecycle.
+A web platform that connects graduates of the Young Women Politicians program, helping them find mentors, request help from alumni, and stay engaged through events.
 
----
-
-## About the Project
-
-The Alumni Networking & Support System is a web-based platform designed to connect graduates within a centralized alumni community.
-
-The system enables graduates to create and manage professional profiles, search for other graduates by expertise or field, send and respond to help requests, and build meaningful professional connections.
-
-Administrators manage registrations, configure profile forms, monitor activity, and analyze system statistics to ensure efficient and organized operation.
+**Young Women Politicians** is an independent movement founded by Nitzan Senior in 2015 to promote women in politics through campus courses and an active graduate community.
 
 ---
 
-## Project Purpose
+## What It Does
 
-This project is part of an academic course focused on simulating a real-world software development process from requirements analysis to final implementation.
+**For Graduates:**
+- Create a profile with your expertise and interests
+- Search for other graduates by field or expertise
+- Send and receive help requests
+- Get notified about relevant events
+- Connect via WhatsApp or email
 
-The main goals of the project are to:
-
-- Analyze and understand user needs and system requirements  
-- Design a structured and scalable software solution  
-- Implement a secure web-based platform  
-- Apply software engineering principles in a practical environment  
-- Gain realistic experience working in a collaborative development team  
-
-Alongside technical implementation, the project emphasizes:
-
-- Professional project management  
-- Team collaboration and task coordination  
-- Clear documentation and structured decision-making  
-- Continuous communication within the team  
-
-This project simulates an industry-level development process and provides practical experience in working on a structured software system.
+**For Admins:**
+- Import graduate data from Excel
+- Create and manage events
+- View system statistics
+- Manage graduate profiles
+- Configure signup forms
 
 ---
 
-## GitHub Workflow
+## User Roles
 
-GitHub is used as the main platform to manage tasks, document decisions, and coordinate teamwork throughout the entire project lifecycle.
-
-We use GitHub to:
-
-- Define and track tasks using Issues  
-- Monitor progress through a Project Board  
-- Develop features using Branches  
-- Ensure safe integration through Pull Requests  
-- Maintain quality via Code Reviews  
-- Document system design and requirements in the Wiki  
+- **Graduate** - Program alumni who can search, connect, and help each other
+- **Admin** - System managers who handle data, events, and configuration
 
 ---
 
-## Purpose of This Wiki
+## Key Features
 
-The main purpose of this Wiki is to document all aspects of the project throughout the academic year.
+### Help Request System
+Graduates can request help from others. The recipient can accept or reject. Contact info is only shared after acceptance.
 
-The Wiki is used to:
+### Smart Event Notifications
+Events are sent only to graduates interested in that topic - no spam.
 
-- Record system requirements and design decisions  
-- Document Use Cases and UML diagrams  
-- Track development progress and milestones  
-- Define workflows, roles, and responsibilities  
-- Serve as a shared knowledge base for the entire team  
+### Privacy Controls
+Your contact information stays private until you choose to share it.
 
-This ensures transparency, continuity, and professional documentation standards.
-
----
-
-## What You Can Find in This Wiki
-
-This Wiki includes:
-
-- Project Overview  
-- Functional & Non-Functional Requirements  
-- Use Case Documentation  
-- Risk Assessment  
-- Test Plan  
-- Team Workflow and Development Process  
-
-Each page represents a structured part of our GitHub-based software development process.
+### Bulk Import
+Admins can upload Excel files with graduate data - the system validates and imports automatically.
 
 ---
 
-## Course Requirement
+## Technical Requirements
 
-This Wiki was created to fulfill the course requirement of practicing a complete GitHub-based workflow.
+- Web application (blue/royal blue design)
+- Supports 700 concurrent users
+- Pages load in under 2 seconds
+- Secure password encryption
+- Works on mobile and desktop
 
-All team members actively contributed through Issues, Pull Requests, Reviews, commits, and Wiki documentation.
+---
 
-The project demonstrates both technical implementation and structured collaboration using professional development tools.
+## Documentation
+
+- [Requirements](Requirements)
+- [Use Cases](Use-Cases)
+
+
+---
+
+## Quick Links
+
+- [View Detailed Requirements →](Requirements)
+- [See All Use Cases →](Use-Cases)
+
+---
+
