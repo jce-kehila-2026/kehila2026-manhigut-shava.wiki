@@ -62,7 +62,7 @@ Admins can upload Excel files with graduate data - the system validates and impo
 ## Documentation
 
 - [Requirements](Requirements)
-- [Use Cases Templates](Use Case Templates)
+- [Use Case Templates](Use Case Templates)
 
 
 ---
