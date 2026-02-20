@@ -41,6 +41,19 @@ Risk scores are calculated as:
 
 ---
 
+## Use Cases Reference
+
+| Code | Use Case |
+|------|----------|
+| UC1 | Register / Login |
+| UC2 | Create and Update Personal Profile |
+| UC3 | Search Graduates by Specialty and Tags |
+| UC4 | Send Help Request |
+| UC5 | Approve or Reject Contact Information Sharing |
+| UC6 | Admin Configuration of Registration Fields |
+
+---
+
 ## Risk Register
 
 | Rank | Code | Risk | Category | Cause | Use Cases | Probability | Impact | Score | Mitigation |
