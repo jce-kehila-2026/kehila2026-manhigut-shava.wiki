@@ -7,4 +7,4 @@
 
 - **Weekly** review of high-risk items  
 - **Monthly** review of medium-risk items  
-- **Immediate** review upon incident occurrence
+- **Immediate** review upon incident occurren
