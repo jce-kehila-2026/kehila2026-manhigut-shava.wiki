@@ -1,207 +1,84 @@
-# System Actors
+# Use Case 1: Search for Graduate
 
-- **Graduate (New User)** – Registers and creates an account.
-- **Graduate (Logged-in User)** – Searches, manages profile, sends and responds to help requests.
-- **Admin** – Manages graduate profiles and monitors system statistics.
+**Use Case Name:** Search for Graduate  
+**Actor(s):** Graduate (logged in)  
+**Description:** A logged-in graduate searches for other graduates by field, expertise, or help needed.
 
----
+## Preconditions
+- Graduate is logged in to the system
+- There are approved graduate profiles in the Centralized Alumni Data database
 
-# Use-Case UML
-
-*(Insert Use-Case UML Diagram Image Here)*
-
----
-
-# Use Case Templates
-
----
-
-## Global Use Case: Alumni Networking & Support System
-
-**Name:** Alumni Networking & Support System  
-
-**Brief Description:**  
-A centralized system that enables graduates to register, manage their profiles, search for other graduates, send and respond to help requests, and allows administrators to monitor system statistics and activity.
-
-**Actors:** Graduate, Admin  
-
-**Preconditions:**
-- System is operational
-- Centralized Alumni Data database is available
-
-**Basic Flow:**
-1. User registers or logs into the system
-2. User accesses system features (search, profile management, help requests)
-3. System retrieves and updates data accordingly
-4. Admin monitors system activity through statistics dashboard
-
-**Exception Flows:**
-- Invalid login credentials
-- Duplicate email during registration
-- Database connection failure
-
-**Postconditions:**
-- System data is updated
-- Users successfully interact with system features
-
----
-
-# User Use Cases
-
----
-
-## Use Case 1: Search for Graduate
-
-**Actors:** Graduate (logged in)
-
-**Preconditions:**
-- Graduate is logged in
-- Approved graduate profiles exist in the database
-
-**Basic Flow:**
+## Basic Flow
 1. Graduate navigates to the "Search for Graduate" page
-2. System displays search interface with keyword and filter options
-3. Graduate enters search keywords
+2. System displays search interface with keyword input field and filter options
+3. Graduate enters search keywords (e.g., "marketing", "legal advice", "accounting")
 4. Graduate clicks "Search"
-5. System queries the database
-6. System retrieves matching graduate profiles
-7. System displays up to 20 results per page
-8. Graduate selects a profile
-9. System displays full profile details
-10. Graduate contacts via WhatsApp or Email
+5. System queries the Centralized Alumni Data database
+6. System retrieves matching graduate profiles based on field/expertise
+7. System displays up to 20 results per page showing: name, field, expertise areas
+8. Graduate clicks on a profile to view full details
+9. System displays complete profile with contact options (WhatsApp link, email address)
+10. Graduate clicks WhatsApp or email to connect directly
 
-**Exception Flows:**
-- No results found → Display message to try different keywords
-- More than 20 results → Display pagination controls
+## Alternative Flows
+- **6a. No results found:**
+  - System displays message: "No graduates found matching your search. Try different keywords."
 
-**Postconditions:**
-- Search results displayed
-- Graduate can contact selected graduate
+- **6b. More than 20 results:**
+  - System displays first 20 results with pagination controls
+  - Graduate can click "Next" to view more results
 
----
+## Postconditions
+- Search results are displayed to the graduate
+- Graduate can contact other graduates directly via displayed contact information
 
-## Use Case 2: Manage Graduate Profile
-
-**Actors:** Graduate / Admin
-
-**Preconditions:**
-- User is logged in
-- Graduate profile exists
-
-**Basic Flow:**
-1. User navigates to "Manage Graduate Profile"
-2. System retrieves current profile data
-3. System displays editable form
-4. User updates information
-5. User clicks "Save Changes"
-6. System validates input
-7. System updates database
-8. System displays confirmation message
-
-**Exception Flows:**
-- Duplicate email → Display error message
-- Required field empty → Display validation error
-- User clicks Cancel → Discard changes
-
-**Postconditions:**
-- Profile updated in database
-- Updated data reflected in search results
 
 ---
 
-## Use Case 3: Sign Up as Graduate
+# Use Case 2: Manage Graduate Profile
 
-**Actors:** Graduate (new user)
+**Use Case Name:** Manage Graduate Profile  
+**Actor(s):** Graduate (logged in) OR Admin  
+**Description:** A graduate edits their own profile information, or an admin edits any graduate's profile.
 
-**Preconditions:**
-- User is not already registered
+## Preconditions
+- Graduate is logged in to the system (for self-editing) OR Admin is logged in (for editing any profile)
+- Graduate has completed the initial onboarding form
 
-**Basic Flow:**
-1. User navigates to web application
-2. User clicks "Sign up as Graduate"
-3. System displays signup form
-4. User fills required and optional fields
-5. User submits form
-6. System validates input
-7. System creates new account (active status)
-8. Password encrypted using bcrypt
-9. Profile data stored in database
-10. Welcome email sent
-11. User automatically logged in
-12. User redirected to dashboard
-13. Success message displayed
+## Basic Flow (Graduate editing own profile)
+1. Graduate navigates to "Manage Graduate Profile" page
+2. System retrieves the graduate's current profile data from Centralized Alumni Data
+3. System displays the profile in editable form with all fields (name, email, phone, field, expertise, areas of interest, bio, etc.)
+4. Graduate updates desired fields (e.g., adds new expertise area, updates phone number, changes availability status)
+5. Graduate clicks "Save Changes"
+6. System validates the updated information
+7. System updates the profile in Centralized Alumni Data
+8. System sends notification confirming the changes
+9. System displays success message: "Profile updated successfully."
 
-**Exception Flows:**
-- Email already exists → Error displayed
-- Missing required fields → Highlight missing fields
-- Weak password → Display password requirement error
+## Alternative Flows
+- **6a. Email address is changed to one that already exists:**
+  - System displays error: "This email is already in use by another graduate."
+  - Graduate must use a different email or keep the current one
 
-**Postconditions:**
-- New graduate account created
-- Graduate logged in
-- Profile searchable by other users
+- **6b. Required field is cleared:**
+  - System displays error: "This field is required and cannot be empty."
+  - Graduate re-enters information
 
----
+- **1a. Admin editing a graduate's profile:**
+  - Admin navigates to graduate management section
+  - Admin searches for and selects a specific graduate
+  - System displays that graduate's profile in editable form
+  - Admin makes changes and clicks "Save"
+  - System updates the profile in Centralized Alumni Data
+  - System sends email to the graduate notifying them of the profile changes made by admin
 
-## Use Case 4: View and Respond to Graduate Help Request
+- **4a. Graduate wants to cancel changes:**
+  - Graduate clicks "Cancel"
+  - System discards unsaved changes
+  - System returns to profile view with original data
 
-**Actors:** Graduate (receiving request)
-
-**Preconditions:**
-- Graduate is logged in
-- Help request exists
-
-**Basic Flow:**
-1. Graduate logs in
-2. System shows pending requests notification
-3. Graduate views requests
-4. System displays request details
-5. Graduate clicks Accept or Reject
-
-**If Accept:**
-- Status updated to "accepted"
-- Contact information shared
-- Email notification sent
-
-**If Reject:**
-- Status updated to "rejected"
-- Contact information remains private
-- Notification sent without contact details
-
-**Postconditions:**
-- Request stored with updated status
-- System history updated
-
----
-
-## Use Case 5: View System Statistics
-
-**Actors:** Admin
-
-**Preconditions:**
-- Admin is logged in
-- System contains activity data
-
-**Basic Flow:**
-1. Admin navigates to statistics dashboard
-2. System retrieves current system data
-3. System displays:
-   - Total Graduates
-   - New Registrations
-   - Active Users
-   - Total Help Requests
-   - Help Request Status breakdown
-   - Most Searched Expertise Areas
-   - Profile Completion Rate
-   - Contact Methods Used
-   - Graduate Growth Chart
-4. Admin reviews statistics
-5. Admin may export report (PDF / Excel)
-
-**Exception Flows:**
-- No data available → Display "N/A"
-- Admin selects custom date range → System recalculates data
-
-**Postconditions:**
-- Statistics displayed
-- Optional report generated for download
+## Postconditions
+- Graduate's profile is updated in Centralized Alumni Data
+- Updated information is immediately reflected in search results
+- If areas of interest changed, future event notifications will match the new interests
