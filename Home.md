@@ -64,7 +64,7 @@ Admins can upload Excel files with graduate data - the system validates and impo
 - [Requirements](Requirements)
 - [Use Case Templates](Use-Case-Templates)
 - [Use Case UML diagram](Use-Case-UML-diagram)
-
+- [Risk Assessment](Risk-Assessment)
 
 ---
 
