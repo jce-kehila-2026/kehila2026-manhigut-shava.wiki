@@ -1,3 +1,6 @@
+[📖 Open the BogrotNet Wiki](https://jce-kehila-2026.github.io/kehila2026-manhigut-shava/wiki.html)
+
+
 # Women's Leadership Alumni Network
 
 ## About
