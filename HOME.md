@@ -1,71 +1,75 @@
-[📖 Open the BogrotNet Wiki](https://jce-kehila-2026.github.io/kehila2026-manhigut-shava/wiki.html)
+# BogrotNet — רשת בוגרות מנהיגות שווה
 
+> פלטפורמת הרשת החברתית הפרטית לבוגרות תוכנית מנהיגות שווה (YWP)  
+> A private social network for alumnae of the Young Women's Program (YWP)
 
-# Women's Leadership Alumni Network
-
-## About
-
-This web app is a secure platform for graduates of "The Movement for Equal Leadership" (התנועה למנהיגות שווה) to connect, share knowledge, and support each other. Graduates create profiles, follow peers, post content, and request help, while privacy is fully protected—contact info is shared only with approval. The system also allows the NGO to track graduate activity over time and reduce reliance on multiple Excel files.
+**Live site:** https://bogrotnet.web.app
 
 ---
 
-## What It Does
+## Quick Navigation
 
-**For Graduates:**
-- Create a profile with your expertise and interests
-- Search for other graduates by field or expertise
-- Send and receive help requests
-- Get notified about relevant events
-- Connect via WhatsApp or email
-
-**For Admins:**
-- Import graduate data from Excel
-- Create and manage events
-- View system statistics
-- Manage graduate profiles
-- Configure signup forms
+| Page | What's inside |
+|------|--------------|
+| [[Home]] | This page — project overview and links |
+| [[User-Guide]] | Step-by-step guide for members and admins |
+| [[Architecture-and-Design]] | System architecture and technical design |
+| [[Requirements]] | Project requirements |
+| [[Use-Case-Templates]] | Use cases |
+| [[Test-Plans]] | Testing documentation |
+| [[Privacy-and-Data-Protection]] | Privacy policy and data handling |
+| [[Risk-Assessment]] | Risk analysis |
 
 ---
 
-## User Roles
+## What is BogrotNet?
 
-- **Graduate** - Program alumni who can search, connect, and help each other
-- **Admin** - System managers who handle data, events, and configuration
+BogrotNet is a secure, invite-only social network built for the graduates ("bogrot") of the Young Women's Program run by the Equal Leadership Movement (מנהיגות שווה). It replaces scattered Excel files and WhatsApp groups with one platform where graduates can:
 
----
+- Connect with each other and stay in touch after the program
+- Post to a shared community feed
+- Chat directly with other graduates
+- Ask for and offer help through the community help feed
+- Find mentors or become one
+- Discover job opportunities and events posted by the organization
 
-## Key Features
-
-### Help Request System
-Graduates can request help from others. The recipient can accept or reject. Contact info is only shared after acceptance.
-
-### Smart Event Notifications
-Events are sent only to graduates interested in that topic - no spam.
-
-### Privacy Controls
-Your contact information stays private until you choose to share it.
-
-### Bulk Import
-Admins can upload Excel files with graduate data - the system validates and imports automatically.
+Admins (YWP staff) can manage the community, moderate content, import/export data, and view analytics — all from a built-in admin panel.
 
 ---
 
-## Technical Requirements
+## Team
 
-- Web application (blue/royal blue design)
-- Supports 700 concurrent users
-- Pages load in under 2 seconds
-- Secure password encryption
-- Works on mobile and desktop
+| Name | Role |
+|------|------|
+| Joelle Zanbil | Team Lead |
+| Shahd Karawi | Developer |
+| Salman Nairoukh | Developer |
 
----
-
-## Documentation
-
-- [Requirements](Requirements)
-- [Use Case Templates](Use-Case-Templates)
-- [Use Case UML diagram](Use-Case-UML-diagram)
-- [Risk Assessment](Risk-Assessment)
+**NGO Contact:** Nitzan Senior Schneior — anitzan86@gmail.com
 
 ---
 
+## Tech Stack
+
+| Layer | Technology |
+|-------|-----------|
+| Frontend | React 19 + Vite 8 |
+| Database | Firebase Firestore |
+| Auth | Firebase Authentication (Email OTP + Google) |
+| Storage | Firebase Storage |
+| Hosting | Firebase Hosting — bogrotnet.web.app |
+| Email | SendGrid via Firebase Cloud Functions |
+
+---
+
+## For Developers — Getting Started
+
+See the [README](https://github.com/jce-kehila-2026/kehila2026-manhigut-shava#readme) for full installation instructions, environment setup, deployment steps, and security/key management guide.
+
+```bash
+git clone https://github.com/jce-kehila-2026/kehila2026-manhigut-shava.git
+cd kehila2026-manhigut-shava/frontend
+cp .env.example .env   # fill in Firebase credentials
+npm install
+npm run dev
+```
