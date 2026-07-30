@@ -1,39 +1,56 @@
 # BogrotNet — רשת בוגרות מנהיגות שווה
 
-> פלטפורמת הרשת החברתית הפרטית לבוגרות תוכנית מנהיגות שווה (YWP)  
+> פלטפורמת הרשת החברתית הפרטית לבוגרות תוכנית מנהיגות שווה  
 > A private social network for alumnae of the Young Women's Program (YWP)
 
 **Live site:** https://bogrotnet.web.app
 
 ---
 
-## Quick Navigation
+## About
 
-| Page | What's inside |
-|------|--------------|
-| [[Home]] | This page — project overview and links |
-| [[User-Guide]] | Step-by-step guide for members and admins |
-| [[Architecture-and-Design]] | System architecture and technical design |
-| [[Requirements]] | Project requirements |
-| [[Use-Case-Templates]] | Use cases |
-| [[Test-Plans]] | Testing documentation |
-| [[Privacy-and-Data-Protection]] | Privacy policy and data handling |
-| [[Risk-Assessment]] | Risk analysis |
+BogrotNet is a secure, invite-only social platform built for the graduates ("bogrot") of **The Movement for Equal Leadership** (התנועה למנהיגות שווה) — an NGO promoting young women's public and political leadership in Israel.
+
+The platform replaces scattered Excel files and WhatsApp groups with a single, private space where graduates can stay connected after the program ends. Every member has a verified profile, and all communication stays within the platform.
+
+The system gives the organization full oversight of the community — from managing members and content to viewing analytics and handling reports — while giving graduates a safe, professional space that feels like a social network built for them.
 
 ---
 
-## What is BogrotNet?
+## What It Does
 
-BogrotNet is a secure, invite-only social network built for the graduates ("bogrot") of the Young Women's Program run by the Equal Leadership Movement (מנהיגות שווה). It replaces scattered Excel files and WhatsApp groups with one platform where graduates can:
+**For Graduates (Members):**
+- Build and maintain a personal profile with your expertise and interests
+- Post to a shared community feed, share stories, like and comment
+- Chat privately with other graduates
+- Ask for help from the community or offer help to others
+- Find or become a mentor
+- Browse job listings and RSVP to events
+- Get birthday wishes from your network
 
-- Connect with each other and stay in touch after the program
-- Post to a shared community feed
-- Chat directly with other graduates
-- Ask for and offer help through the community help feed
-- Find mentors or become one
-- Discover job opportunities and events posted by the organization
+**For Admins (YWP Staff):**
+- Manage all member accounts (create, edit, delete, import from Excel)
+- Moderate posts and handle reports
+- Block problematic email addresses
+- View full activity logs and statistics
+- Configure the homepage slideshow
+- Assign granular admin permissions to staff members
 
-Admins (YWP staff) can manage the community, moderate content, import/export data, and view analytics — all from a built-in admin panel.
+---
+
+## Wiki Pages
+
+| Page | What's inside |
+|------|--------------|
+| [[Home]] | Project overview (this page) |
+| [[User-Guide]] | Full guide for members — feed, chat, help posts, profile |
+| [[Admin-Guide]] | Full guide for admins — users, permissions, moderation |
+| [[Architecture-and-Design]] | System architecture and technical design |
+| [[Requirements]] | Project requirements |
+| [[Use-Case-Templates]] | Use case documentation |
+| [[Test-Plans]] | Testing documentation |
+| [[Privacy-and-Data-Protection]] | Privacy policy and data handling |
+| [[Risk-Assessment]] | Risk analysis |
 
 ---
 
@@ -41,11 +58,11 @@ Admins (YWP staff) can manage the community, moderate content, import/export dat
 
 | Name | Role |
 |------|------|
-| Joelle Zanbil | Team Lead |
+| Joelle Zanbil | Team Lead & Developer |
 | Shahd Karawi | Developer |
 | Salman Nairoukh | Developer |
 
-**NGO Contact:** Nitzan Senior Schneior — anitzan86@gmail.com
+**NGO Contact:** Nitzan Senior Schneior — anitzan86@gmail.com / 058-627-7762
 
 ---
 
@@ -54,22 +71,14 @@ Admins (YWP staff) can manage the community, moderate content, import/export dat
 | Layer | Technology |
 |-------|-----------|
 | Frontend | React 19 + Vite 8 |
-| Database | Firebase Firestore |
-| Auth | Firebase Authentication (Email OTP + Google) |
-| Storage | Firebase Storage |
+| Database | Cloud Firestore (Firebase) |
+| Authentication | Firebase Auth — Email OTP + Google OAuth |
+| File Storage | Firebase Storage |
 | Hosting | Firebase Hosting — bogrotnet.web.app |
-| Email | SendGrid via Firebase Cloud Functions |
+| Email (OTP) | SendGrid via Firebase Cloud Functions |
 
 ---
 
-## For Developers — Getting Started
+## For Developers
 
-See the [README](https://github.com/jce-kehila-2026/kehila2026-manhigut-shava#readme) for full installation instructions, environment setup, deployment steps, and security/key management guide.
-
-```bash
-git clone https://github.com/jce-kehila-2026/kehila2026-manhigut-shava.git
-cd kehila2026-manhigut-shava/frontend
-cp .env.example .env   # fill in Firebase credentials
-npm install
-npm run dev
-```
+See the [README](https://github.com/jce-kehila-2026/kehila2026-manhigut-shava#readme) for full installation, environment setup, deployment, and handover documentation.
