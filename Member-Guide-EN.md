@@ -17,15 +17,13 @@
 2. [Signing In](#2-signing-in)
 3. [Your Profile](#3-your-profile)
 4. [The Community Feed](#4-the-community-feed)
-5. [Stories](#5-stories)
-6. [Asking for Help](#6-asking-for-help)
-7. [Offering Help to Others](#7-offering-help-to-others)
-8. [Private Messages](#8-private-messages)
-9. [Notifications](#9-notifications)
-10. [Mentorship](#10-mentorship)
-11. [Jobs & Events](#11-jobs--events)
-12. [Language & Dark Mode](#12-language--dark-mode)
-13. [Something Not Working?](#13-something-not-working)
+5. [Asking for Help](#5-asking-for-help)
+6. [Offering Help to Others](#6-offering-help-to-others)
+7. [Private Messages](#7-private-messages)
+8. [Notifications](#8-notifications)
+9. [Mentorship](#9-mentorship)
+10. [Language & Dark Mode](#10-language--dark-mode)
+11. [Something Not Working?](#11-something-not-working)
 
 ---
 
@@ -44,7 +42,7 @@ If this is your first time on BogrotNet, follow these steps:
 
 You're in! Your account is now created.
 
-![Sign-up page — Create Account form with first name, last name, email, and phone fields](images/signup.png)
+![Sign-up page — Create Account form with first name, last name, email, and phone fields](images/signup-annotated.png)
 
 ---
 
@@ -66,7 +64,7 @@ If you already have an account:
 2. Type your email → click **Send reset link**
 3. Open the email you receive → click the link inside → create a new password
 
-![Login page — email and password fields with Continue with Google option](images/login.png)
+![Login page — email and password fields with Continue with Google option](images/login-signin.png)
 
 ---
 
@@ -83,7 +81,7 @@ Click your **name or photo** in the top navigation bar → then click **Profile*
 3. When you're done → click **Save Changes**  
 4. The button turns **green with a checkmark ✓** — that means it's saved!
 
-![Profile page — About tab with personal information fields](images/profile-edit.png)
+![Profile page — About tab with personal information fields](images/profile-edit-about.png)
 
 ### Changing your profile photo
 1. On your profile page, move your mouse over your **round photo** — a pencil icon will appear
@@ -91,13 +89,13 @@ Click your **name or photo** in the top navigation bar → then click **Profile*
 3. Move and resize the photo until it looks right
 4. Click **Crop & Upload** — your photo updates immediately
 
-![Profile page — hover over your round photo to see the pencil edit icon](images/profile-edit.png)
+![Profile page — hover over your round photo to see the pencil edit icon](images/profile-edit-photo.png)
 
 ### Changing your cover photo (the banner at the top)
 1. Click the **blue banner** at the top of your profile page
 2. Pick a photo → crop it → click **Crop & Upload**
 
-![Profile page — click the banner at the top to change your cover photo](images/profile-edit.png)
+![Profile page — click the banner at the top to change your cover photo](images/profile-edit-cover.png)
 
 ### Account settings (Account tab)
 Click the **Account** tab on your profile to:
@@ -105,7 +103,7 @@ Click the **Account** tab on your profile to:
 - Change your email address (you'll get a verification code to confirm)
 - Reset your password
 
-![Profile page — About tab with all profile and social link settings](images/profile-edit.png)
+![Profile page — About tab with all profile and social link settings](images/profile-edit-social.png)
 
 ---
 
@@ -119,7 +117,7 @@ The community feed is the main page — it's like a private Facebook for BogrotN
 3. To add a photo or video, click the **image icon** (📷)
 4. Click **Post** — everyone in the community can see it
 
-![Community feed — the main page where members share posts and updates](images/community-feed.png)
+![Community feed — the main page where members share posts and updates](images/community-feed-post.png)
 
 ### Interacting with posts
 
@@ -132,31 +130,13 @@ The community feed is the main page — it's like a private Facebook for BogrotN
 | Delete your own post | Click **⋯** → **Delete** |
 | Report a post | Click **⋯** → **Report** → pick a reason |
 
-![Community feed — a post with like, comment, and translate options](images/community-feed-he.png)
+![Community feed — a post with like, comment, and translate options](images/community-feed-translate.png)
 
 ![Community feed — same post shown in English after clicking Translate](images/community-feed.png)
 
 ---
 
-## 5. Stories
-
-Stories are photos that disappear after 24 hours — like Instagram or WhatsApp stories.
-
-### Posting a story
-1. At the top of the feed, you'll see a row of **circles** (one for each person's story)
-2. Click **your own circle** (your photo or a "+" icon)
-3. Pick a photo from your device → it posts immediately
-4. It disappears on its own after 24 hours
-
-### Watching stories
-- Click any circle to see that person's story in full screen
-- Click the **left side** to go back, the **right side** to go forward
-
-![Home page — quick navigation to Community, Messages, Find Help, and My Profile](images/home.png)
-
----
-
-## 6. Asking for Help
+## 5. Asking for Help
 
 The Help section is where you can post a request and ask the community for help — for example, looking for a connection in a certain field, needing advice, or anything else.
 
@@ -173,13 +153,13 @@ The Help section is where you can post a request and ask the community for help 
 ### Editing or closing your request
 - Click **⋯** on your help post → **Edit** to change it, or **Delete** once you no longer need help
 
-![Help Posts page — click "+ Post a Help Request" to share what you need](images/help-posts.png)
+![Help Posts page — click "+ Post a Help Request" to share what you need](images/help-posts-annotated.png)
 
-![Help Posts page with all open help requests from community members](images/help-posts.png)
+![Help Posts page with all open help requests from community members](images/help-posts-annotated.png)
 
 ---
 
-## 7. Offering Help to Others
+## 6. Offering Help to Others
 
 ### Browsing help requests
 1. Click **Help** in the navigation bar
@@ -197,13 +177,13 @@ The Help section is where you can post a request and ask the community for help 
 2. Click the **Request Help** button (sends them a private help message)
 3. They get a notification and can reply to you
 
-![Help Posts — Find a Member panel with "Send Help Request" buttons next to each member](images/help-find-member.png)
+![Help Posts — Find a Member panel with "Send Help Request" buttons next to each member](images/help-find-member-annotated.png)
 
-![Help Posts — you can also send a direct help request to a specific member](images/help-find-member.png)
+![Help Posts — you can also send a direct help request to a specific member](images/help-find-member-annotated.png)
 
 ---
 
-## 8. Private Messages
+## 7. Private Messages
 
 Private messages are only between you and one other person — no one else can see them, including admins.
 
@@ -218,11 +198,11 @@ Private messages are only between you and one other person — no one else can s
 - Send photos (click the 📷 icon, up to 10 MB)
 - See all your conversations in the panel on the left
 
-![Direct Messages — private chat conversation with a community member](images/chat.png)
+![Direct Messages — private chat conversation with a community member](images/chat-annotated.png)
 
 ---
 
-## 9. Notifications
+## 8. Notifications
 
 The **bell icon** 🔔 in the top bar shows you when something happens related to you.
 
@@ -238,11 +218,11 @@ The **bell icon** 🔔 in the top bar shows you when something happens related t
 - Click any notification to jump to the relevant post or message
 - Click **Mark all as read** to clear the red badge
 
-![Home page — the bell icon in the top navigation bar shows new notifications](images/home.png)
+![Home page — the bell icon in the top navigation bar shows new notifications](images/home-bell.png)
 
 ---
 
-## 10. Mentorship
+## 9. Mentorship
 
 ### If you want to become a mentor
 1. Go to your **Profile** → **Profile** tab
@@ -250,7 +230,7 @@ The **bell icon** 🔔 in the top bar shows you when something happens related t
 3. Fill in the areas you can mentor in
 4. Click **Save Changes** — you now appear as a mentor to other members
 
-![Profile page — turn on "I am available as a mentor" to appear in the mentor list](images/profile-edit.png)
+![Profile page — turn on "I am available as a mentor" to appear in the mentor list](images/profile-edit-about.png)
 
 ### If you want to find a mentor
 1. Go to a member's profile who is listed as a mentor
@@ -261,38 +241,22 @@ The **bell icon** 🔔 in the top bar shows you when something happens related t
 - When someone asks you to mentor them, you will get a notification
 - Click the notification → click **Accept** or **Decline**
 
-![Home page — mentorship request notifications appear in the bell icon](images/home.png)
+![Home page — mentorship request notifications appear in the bell icon](images/home-bell.png)
 
 ---
 
-## 11. Jobs & Events
-
-### Jobs board
-- Click **Jobs** in the navigation bar to see job listings
-- Click **+ Post a Job** to add a listing (any verified member can do this)
-
-![Community feed — where job listings and community events are shared](images/community-feed.png)
-
-### Events board
-- Click **Events** in the navigation bar
-- Click **RSVP** on any event you want to attend
-
-![Community feed — where job listings and community events are shared](images/community-feed.png)
-
----
-
-## 12. Language & Dark Mode
+## 10. Language & Dark Mode
 
 At the top of every page:
 
 - **Language switch:** Click **עב / EN** to switch between Hebrew (right-to-left) and English (left-to-right)
 - **Dark mode:** Click the ☀️ sun or 🌙 moon icon to switch between light and dark backgrounds
 
-![Login page — language toggle buttons (EN / עב / ע) in the top navigation bar](images/login.png)
+![Login page — language toggle buttons (EN / עב / ע) in the top navigation bar](images/login-lang.png)
 
 ---
 
-## 13. Something Not Working?
+## 11. Something Not Working?
 
 | Problem | What to try |
 |---------|------------|
