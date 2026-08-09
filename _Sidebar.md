@@ -1,21 +1,21 @@
-## מדריכים / Guides
+﻿## מדריכים / Guides
 
-### 👤 חברות / Members
-- [[Member-Guide-EN|📖 Member Guide (English)]]
-- [[Member-Guide-HE|📖 מדריך חברות (עברית)]]
+### ⚙️ Admin Guides
+- [🛠️ Admin Guide (English)](Admin-Guide-EN)
+- [🛠️ מדריך אדמין (עברית)](Admin-Guide-HE)
 
-### ⚙️ אדמין / Admins
-- [[Admin-Guide-EN|🛠️ Admin Guide (English)]]
-- [[Admin-Guide-HE|🛠️ מדריך אדמין (עברית)]]
+### 👤 User Guides
+- [📖 User Guide (English)](Member-Guide-EN)
+- [📖 מדריך משתמשות (עברית)](Member-Guide-HE)
 
 ---
 
-## מסמכים טכניים / Technical Docs
+## Technical Docs
 
-- [[Home|🏠 Home]]
-- [[Architecture-and-Design|Architecture & Design]]
-- [[Requirements|Requirements]]
-- [[Use-Case-Templates|Use Cases]]
-- [[Test-Plans|Test Plans]]
-- [[Privacy-and-Data-Protection|Privacy & Data]]
-- [[Risk-Assessment|Risk Assessment]]
+- [🏠 Home](Home)
+- [Architecture & Design](Architecture-and-Design)
+- [Requirements](Requirements)
+- [Use Cases](Use-Case-Templates)
+- [Test Plans](Test-Plans)
+- [Privacy & Data](Privacy-and-Data-Protection)
+- [Risk Assessment](Risk-Assessment)

@@ -70,7 +70,7 @@ Every admin is still a regular member — they have a profile, can post, chat, e
 
 The person will see the Admin panel in their navigation bar the next time they open the site.
 
-> 📸 **[Screenshot: Edit user modal with "Is Admin" toggle turned ON]**
+![Admin > Users tab — Make Admin button](images/admin-users.jpg)
 
 ---
 
@@ -83,7 +83,7 @@ The person will see the Admin panel in their navigation bar the next time they o
 
 Their admin access is removed immediately.
 
-> 📸 **[Screenshot: Edit user modal with "Is Admin" toggle turned OFF]**
+![Admin > Users tab — user management actions](images/admin-users.jpg)
 
 ---
 
@@ -103,7 +103,7 @@ Even after you turn on "Is Admin", the person starts with **no permissions**. Yo
 | **Manage Slideshow** | Upload, reorder, or delete images on the homepage banner |
 | **Manage Permissions** | Change other admins' permission flags (give this only to senior staff) |
 
-> 📸 **[Screenshot: The permissions checkboxes inside the Edit User screen]**
+![Set Admin Permissions modal with permission checkboxes](images/admin-perms.jpg)
 
 ---
 
@@ -114,12 +114,12 @@ Go to **Admin** → **Users**
 ### What you see
 A searchable table with all registered members. Columns: name, email, city, registration date, verified status, admin status.
 
-> 📸 **[Screenshot: Users tab — full member list view]**
+![Admin > Users tab showing all 40 members](images/admin-users.jpg)
 
 ### Searching for a member
 - Type a name or email in the search box → the list filters automatically
 
-> 📸 **[Screenshot: Search box with results filtered]**
+![Admin > Users tab with search and filter options](images/admin-users.jpg)
 
 ### Editing a member's info
 1. Click **Edit** on any row
@@ -128,7 +128,7 @@ A searchable table with all registered members. Columns: name, email, city, regi
 
 > Note: If you change their email here, their login email also changes.
 
-> 📸 **[Screenshot: Edit user modal with all fields visible]**
+![Admin > Users tab — editing a member](images/admin-users.jpg)
 
 ### Deleting a member
 1. Click **Edit** on the member → scroll down → click **Delete**  
@@ -136,7 +136,7 @@ A searchable table with all registered members. Columns: name, email, city, regi
 2. A confirmation message appears — click **Confirm**
 3. The account is **permanently deleted** — this cannot be undone
 
-> 📸 **[Screenshot: Delete confirmation dialog]**
+![Admin > Users tab — delete action](images/admin-users.jpg)
 
 ### Importing members from an Excel file
 1. Click **Import** at the top of the Users tab
@@ -145,12 +145,12 @@ A searchable table with all registered members. Columns: name, email, city, regi
 4. Review the preview — it shows exactly which accounts will be created or updated
 5. Click **Confirm Import**
 
-> 📸 **[Screenshot: Import Excel screen with file preview]**
+![Admin panel overview](images/admin-dashboard.jpg)
 
 ### Exporting the member list
 Click **Export** at the top of the Users tab → a .xlsx file downloads to your computer with all member data.
 
-> 📸 **[Screenshot: Export button and downloaded file]**
+![Admin > Users tab — export option](images/admin-users.jpg)
 
 ---
 
@@ -170,7 +170,7 @@ You can see all posts from all members.
 - A member reported it and after reviewing you agree it should come down
 - It's a test post or duplicate
 
-> 📸 **[Screenshot: Admin Posts tab with delete option visible]**
+![Admin > Posts tab showing all community posts](images/admin-posts.jpg)
 
 ---
 
@@ -192,7 +192,7 @@ When a member clicks **Report** on a post, it appears here.
 | **Resolve** | You looked at it and took action (deleted the post, warned the user, etc.) |
 | **Dismiss** | You looked at it and decided no action is needed |
 
-> 📸 **[Screenshot: Reports tab with a report open]**
+![Admin > Reports & Blacklist tab](images/admin-reports.jpg)
 
 ---
 
@@ -208,7 +208,7 @@ The blacklist prevents specific email addresses from creating or accessing an ac
 
 Anyone using that email is immediately blocked from the site.
 
-> 📸 **[Screenshot: Blacklist tab with the + Add button]**
+![Admin > Reports & Blacklist tab](images/admin-reports.jpg)
 
 ### Removing an email from the blacklist
 1. Find the email in the list
@@ -216,7 +216,7 @@ Anyone using that email is immediately blocked from the site.
 
 They can register and log in again after being removed.
 
-> 📸 **[Screenshot: Blacklist entry with Remove button]**
+![Admin > Reports & Blacklist — blacklist management](images/admin-reports.jpg)
 
 ---
 
@@ -246,7 +246,7 @@ A full record of everything that happens in the system, in order from newest to 
 - Search by name or email to see one person's history
 - Each row shows: who did it, what they did, when
 
-> 📸 **[Screenshot: Activity Log tab with entries visible]**
+![Admin > Activity Logs tab with full action history](images/admin-actlog.jpg)
 
 ---
 
@@ -266,7 +266,7 @@ Go to **Admin** → **Statistics**
 - See which cities have the most graduates (useful for planning local events)
 - Track growth over time
 
-> 📸 **[Screenshot: Statistics tab with charts]**
+![Admin > Data / Statistics tab with charts](images/admin-stats.jpg)
 
 ---
 
@@ -290,4 +290,4 @@ The homepage shows a rotating image slideshow to visitors before they log in.
 
 Changes go live on the site right away — no restart needed.
 
-> 📸 **[Screenshot: Slideshow management tab with images listed]**
+![Admin panel showing the Slideshow tab in navigation](images/admin-dashboard.jpg)
