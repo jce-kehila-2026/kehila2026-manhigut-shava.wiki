@@ -70,7 +70,7 @@ Every admin is still a regular member — they have a profile, can post, chat, e
 
 The person will see the Admin panel in their navigation bar the next time they open the site.
 
-![Admin > Users tab — Make Admin button](images/admin-users.jpg)
+![Admin > Users tab — member list with "Make Admin" button in the Actions column](images/admin-users.png)
 
 ---
 
@@ -83,7 +83,7 @@ The person will see the Admin panel in their navigation bar the next time they o
 
 Their admin access is removed immediately.
 
-![Admin > Users tab — user management actions](images/admin-users.jpg)
+![Admin > Users tab — "Edit User", "Make Admin", and "Delete" buttons for each member](images/admin-users.png)
 
 ---
 
@@ -103,7 +103,7 @@ Even after you turn on "Is Admin", the person starts with **no permissions**. Yo
 | **Manage Slideshow** | Upload, reorder, or delete images on the homepage banner |
 | **Manage Permissions** | Change other admins' permission flags (give this only to senior staff) |
 
-![Set Admin Permissions modal with permission checkboxes](images/admin-perms.jpg)
+![Set Admin Permissions modal — choose exactly which parts of the admin panel this person can access](images/admin-perms.png)
 
 ---
 
@@ -114,12 +114,12 @@ Go to **Admin** → **Users**
 ### What you see
 A searchable table with all registered members. Columns: name, email, city, registration date, verified status, admin status.
 
-![Admin > Users tab showing all 40 members](images/admin-users.jpg)
+![Admin > Users tab — all 40 registered members with their status and join date](images/admin-users.png)
 
 ### Searching for a member
 - Type a name or email in the search box → the list filters automatically
 
-![Admin > Users tab with search and filter options](images/admin-users.jpg)
+![Admin > Users tab — search by name or email, filter by Admins Only / Online Now / Pending / Blacklisted](images/admin-users.png)
 
 ### Editing a member's info
 1. Click **Edit** on any row
@@ -128,7 +128,7 @@ A searchable table with all registered members. Columns: name, email, city, regi
 
 > Note: If you change their email here, their login email also changes.
 
-![Admin > Users tab — editing a member](images/admin-users.jpg)
+![Admin > Users tab — click "Edit User" on any member to modify their details](images/admin-users.png)
 
 ### Deleting a member
 1. Click **Edit** on the member → scroll down → click **Delete**  
@@ -136,7 +136,7 @@ A searchable table with all registered members. Columns: name, email, city, regi
 2. A confirmation message appears — click **Confirm**
 3. The account is **permanently deleted** — this cannot be undone
 
-![Admin > Users tab — delete action](images/admin-users.jpg)
+![Admin > Users tab — "Delete" button permanently removes the account](images/admin-users.png)
 
 ### Importing members from an Excel file
 1. Click **Import** at the top of the Users tab
@@ -145,12 +145,12 @@ A searchable table with all registered members. Columns: name, email, city, regi
 4. Review the preview — it shows exactly which accounts will be created or updated
 5. Click **Confirm Import**
 
-![Admin panel overview](images/admin-dashboard.jpg)
+![Admin > Data tab — "Upload Excel" button for importing member data from a spreadsheet](images/admin-data.png)
 
 ### Exporting the member list
 Click **Export** at the top of the Users tab → a .xlsx file downloads to your computer with all member data.
 
-![Admin > Users tab — export option](images/admin-users.jpg)
+![Admin > Data tab — "Download Excel" button exports all member data to a .xlsx file](images/admin-data.png)
 
 ---
 
@@ -170,7 +170,7 @@ You can see all posts from all members.
 - A member reported it and after reviewing you agree it should come down
 - It's a test post or duplicate
 
-![Admin > Posts tab showing all community posts](images/admin-posts.jpg)
+![Admin > Posts tab — all 7 posts with Author, Content, Pin, and Delete actions](images/admin-posts.png)
 
 ---
 
@@ -192,7 +192,7 @@ When a member clicks **Report** on a post, it appears here.
 | **Resolve** | You looked at it and took action (deleted the post, warned the user, etc.) |
 | **Dismiss** | You looked at it and decided no action is needed |
 
-![Admin > Reports & Blacklist tab](images/admin-reports.jpg)
+![Admin > Reports & Blacklist tab — pending reports with Mark Resolved, Dismiss, Delete, and Convo buttons](images/admin-reports.png)
 
 ---
 
@@ -208,7 +208,7 @@ The blacklist prevents specific email addresses from creating or accessing an ac
 
 Anyone using that email is immediately blocked from the site.
 
-![Admin > Reports & Blacklist tab](images/admin-reports.jpg)
+![Admin > Reports & Blacklist tab — pending reports with Mark Resolved, Dismiss, Delete, and Convo buttons](images/admin-reports.png)
 
 ### Removing an email from the blacklist
 1. Find the email in the list
@@ -216,7 +216,7 @@ Anyone using that email is immediately blocked from the site.
 
 They can register and log in again after being removed.
 
-![Admin > Reports & Blacklist — blacklist management](images/admin-reports.jpg)
+![Admin > Reports & Blacklist tab — Blacklist section where you can block specific email addresses](images/admin-reports.png)
 
 ---
 
@@ -246,7 +246,7 @@ A full record of everything that happens in the system, in order from newest to 
 - Search by name or email to see one person's history
 - Each row shows: who did it, what they did, when
 
-![Admin > Activity Logs tab with full action history](images/admin-actlog.jpg)
+![Admin > Activity Logs tab — 121 entries showing who did what and when](images/admin-actlog.png)
 
 ---
 
@@ -266,7 +266,7 @@ Go to **Admin** → **Statistics**
 - See which cities have the most graduates (useful for planning local events)
 - Track growth over time
 
-![Admin > Data / Statistics tab with charts](images/admin-stats.jpg)
+![Admin > Data tab — region distribution pie chart and new members over time graph](images/admin-data.png)
 
 ---
 
@@ -290,4 +290,4 @@ The homepage shows a rotating image slideshow to visitors before they log in.
 
 Changes go live on the site right away — no restart needed.
 
-![Admin panel showing the Slideshow tab in navigation](images/admin-dashboard.jpg)
+![Admin > Slideshow tab — upload images, drag to reorder, preview the homepage banner on the right](images/admin-slideshow.png)
