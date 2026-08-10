@@ -1,4 +1,10 @@
-﻿## מדריכים / Guides
+﻿## 📋 תיעוד / Documentation
+
+- [📄 Software Documentation / תיעוד התוכנה](Software-Documentation)
+
+---
+
+## מדריכים / Guides
 
 ### ⚙️ Admin Guides
 - [🛠️ Admin Guide (English)](Admin-Guide-EN)

@@ -43,8 +43,9 @@ The system gives the organization full oversight of the community — from manag
 | Page | What's inside |
 |------|--------------|
 | [[Home]] | Project overview (this page) |
-| [[User-Guide]] | Full guide for members — feed, chat, help posts, profile |
-| [[Admin-Guide]] | Full guide for admins — users, permissions, moderation |
+| [[Software-Documentation]] | **Summary doc for the organization** — installation, user instructions, FAQ, support |
+| [[Member-Guide-EN]] / [[Member-Guide-HE]] | Full guide for members — feed, chat, help posts, profile |
+| [[Admin-Guide-EN]] / [[Admin-Guide-HE]] | Full guide for admins — users, permissions, moderation |
 | [[Architecture-and-Design]] | System architecture and technical design |
 | [[Requirements]] | Project requirements |
 | [[Use-Case-Templates]] | Use case documentation |
