@@ -6,11 +6,6 @@
 
 ---
 
-> **How to add screenshots to this page:**  
-> Open this page on GitHub → click the ✏️ pencil (Edit) button → drag your screenshot image directly into the text box → GitHub uploads it for you and inserts the link → click **Save Page**.
-
----
-
 ## Table of Contents
 
 1. [Signing Up](#1-signing-up)
