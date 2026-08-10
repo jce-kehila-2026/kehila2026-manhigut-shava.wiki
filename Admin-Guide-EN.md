@@ -208,7 +208,7 @@ The blacklist prevents specific email addresses from creating or accessing an ac
 
 Anyone using that email is immediately blocked from the site.
 
-![Admin > Reports & Blacklist tab — pending reports with Mark Resolved, Dismiss, Delete, and Convo buttons](images/admin-reports-annotated.png)
+![Admin > Blacklist tab — type an email in the search field to add it to the blacklist](images/admin-blacklist-add.png)
 
 ### Removing an email from the blacklist
 1. Find the email in the list
@@ -216,7 +216,7 @@ Anyone using that email is immediately blocked from the site.
 
 They can register and log in again after being removed.
 
-![Admin > Reports & Blacklist tab — Blacklist section where you can block specific email addresses](images/admin-reports-annotated.png)
+![Admin > Blacklist tab — click "Block" next to a member recommended for blacklisting](images/admin-blacklist-block.png)
 
 ---
 
