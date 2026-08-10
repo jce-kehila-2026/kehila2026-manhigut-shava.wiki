@@ -83,8 +83,6 @@ The person will see the Admin panel in their navigation bar the next time they o
 
 Their admin access is removed immediately.
 
-![Admin > Users tab — "Edit User", "Make Admin", and "Delete" buttons for each member](images/admin-users-edit.png)
-
 ---
 
 ## 5. Admin Permissions — What Each One Does
