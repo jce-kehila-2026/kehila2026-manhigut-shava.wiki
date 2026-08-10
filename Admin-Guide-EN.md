@@ -289,3 +289,10 @@ The homepage shows a rotating image slideshow to visitors before they log in.
 Changes go live on the site right away — no restart needed.
 
 ![Admin > Slideshow tab — upload images, drag to reorder, preview the homepage banner on the right](images/admin-slideshow.png)
+
+---
+
+## Technical Contact
+
+For bugs, site errors, or anything that needs a developer:  
+**Joelle Zanbil** — joellezanbil2911@gmail.com

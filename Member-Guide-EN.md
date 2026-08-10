@@ -259,3 +259,6 @@ At the top of every page:
 | My profile photo won't update | Use a JPG or PNG file under 5 MB |
 | I can't find a specific member | Use the **Members** section and search by name |
 | Something else is wrong | Contact your YWP admin — they can help from the admin panel |
+
+**Technical issues with the site itself** (bugs, something broken, the site is down):  
+Contact the developer — **Joelle Zanbil**: joellezanbil2911@gmail.com
