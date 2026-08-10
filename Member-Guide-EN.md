@@ -155,8 +155,6 @@ The Help section is where you can post a request and ask the community for help 
 
 ![Help Posts page — click "+ Post a Help Request" to share what you need](images/help-posts-annotated.png)
 
-![Help Posts page with all open help requests from community members](images/help-posts-annotated.png)
-
 ---
 
 ## 6. Offering Help to Others
@@ -178,8 +176,6 @@ The Help section is where you can post a request and ask the community for help 
 3. They get a notification and can reply to you
 
 ![Help Posts — Find a Member panel with "Send Help Request" buttons next to each member](images/help-find-member-annotated.png)
-
-![Help Posts — you can also send a direct help request to a specific member](images/help-find-member-annotated.png)
 
 ---
 
@@ -230,8 +226,6 @@ The **bell icon** 🔔 in the top bar shows you when something happens related t
 3. Fill in the areas you can mentor in
 4. Click **Save Changes** — you now appear as a mentor to other members
 
-![Profile page — turn on "I am available as a mentor" to appear in the mentor list](images/profile-edit-about.png)
-
 ### If you want to find a mentor
 1. Go to a member's profile who is listed as a mentor
 2. Click the **Request Mentorship** button
@@ -240,8 +234,6 @@ The **bell icon** 🔔 in the top bar shows you when something happens related t
 ### Responding to mentorship requests
 - When someone asks you to mentor them, you will get a notification
 - Click the notification → click **Accept** or **Decline**
-
-![Home page — mentorship request notifications appear in the bell icon](images/home-bell.png)
 
 ---
 
